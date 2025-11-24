@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "nextjs-proxy-request",
   "private": true,
   "scripts": {
     "build": "turbo run build",
